@@ -10,12 +10,12 @@ PostgreSQL/PostGIS, mit Bericht und Änderungsprotokoll je Lauf. Das läuft heut
 [Video herunterladen (MP4, 0,9 MB)](https://github.com/panoherbe/geoimport/raw/main/medien/rundgang.mp4) · Text des
 Rundgangs weiter unten.</sub>
 
-> **Demo-Version.** Dieses Repository zeigt Bilder, Messwerte und Prüfprotokolle des Prototyps. Der Quellcode ist nicht Teil der Demo-Version. Fassungen bis einschließlich Commit `9425fe7` stehen unter AGPL-3.0 (ab 04.11.2026; Stände bis Commit 8c364c3 unter Apache-2.0) und bleiben unter dieser Lizenz; ab dem Commit „Demo-Version“ (14.12.2026) gilt: alle Rechte vorbehalten.
+> **Demo-Version.** Dieses Repository zeigt Bilder, Messwerte und Prüfprotokolle des Prototyps. Der Quellcode ist nicht Teil der Demo-Version. Fassungen bis einschließlich Commit `9425fe7` stehen unter AGPL-3.0-only (ab 04.11.2026; Stände bis Commit 2d90982, in der älteren Historie 8c364c3, unter Apache-2.0) und bleiben unter dieser Lizenz; ab dem Commit „Demo-Version“ (14.12.2026) gilt: alle Rechte vorbehalten.
 > **Vorführung und Einsicht im Termin für Verwaltungen, Vergabestellen und Partner auf Anfrage:** [kontakt@panoherbe.com](mailto:kontakt@panoherbe.com).
 
-## Was Sie brauchen → läuft hier schon
+## Was Sie brauchen → läuft im Prototyp
 
-| Was Sie brauchen | läuft hier schon |
+| Was Sie brauchen | läuft im Prototyp |
 |---|---|
 | Daten aus Kartendiensten (WFS) übernehmen | Gemeindegrenzen aus dem WFS der Geobasis Brandenburg: 413 Gemeinden, MULTIPOLYGON, EPSG:4326, zusammen 29.653 km² (02.11.2026) |
 | Große Statistik-Tabellen (CSV) übernehmen | INKAR 2025 des BBSR, ZIP-Datei mit 434 MB, als Datenstrom gelesen: 63.426.864 Zeilen geprüft, 1.285.774 für die Gemeinden Brandenburgs übernommen, 264 Indikatoren, 1995–2024 (02.11.2026) |
@@ -41,7 +41,7 @@ denselben Zahlen: [nachweis/2026-11-03](nachweis/2026-11-03/PROTOKOLL.md).
   Verbindung zwischen beiden Quellen.
 - **Weniger Risiko bei der Lieferung:** Datenmodell, Ablauf, Fehlerverhalten und Tests stehen; der Auftrag geht in
   Ihre Quellen, Ihre Plattform und die Übergabe.
-- **Keine Bindung an einen Anbieter:** Standardtechnik (Python, PostgreSQL/PostGIS) und Dokumentation auf Deutsch.
+- **Übergabe ohne Sonderwege:** Standardtechnik (Python, PostgreSQL/PostGIS) und Dokumentation auf Deutsch.
 
 ## So sieht es aus
 
@@ -79,7 +79,7 @@ Ein Prototyp, gebaut, um zu zeigen, dass der Ansatz an echten Quellen trägt. Ke
 
 | Heute noch nicht enthalten | Was ein Auftrag ergänzen würde |
 |---|---|
-| Das verbindliche Schema der Zielplattform; die Tests nutzen eine eigene, minimale Tabellendefinition nach dem Vorbild der Plattform (`tests/mosidi_tabellen.sql`) | Abgleich mit dem Schema, das der Betreiber bereitstellt, und dessen Tabellennamen in den Quelldateien |
+| Das verbindliche Schema der Zielplattform; die Tests nutzen eine eigene, minimale Tabellendefinition nach dem Vorbild der Plattform | Abgleich mit dem Schema, das der Betreiber bereitstellt, und dessen Tabellennamen in den Quelldateien |
 | Suche nach dem neuesten INKAR-Jahrgang; Import der Indikator-Beschreibungen (`dashboard_data_metadata`) | beides ergänzen |
 | Weitere Quellen | je Quelle eine Konfigurationsdatei, mit Test |
 | Wiederholte Elemente gleichen Namens im GML werden zusammengefasst (der letzte Wert gilt) | nach Bedarf der Quellen |
@@ -114,6 +114,6 @@ in die Seite gezeichnet, ohne Ton. Die Schlusskarte wurde am 04.11.2026 nach dem
 
 ## Lizenz
 
-© 2026 Panagiotis Herbe, alle Rechte vorbehalten ([`LICENSE`](LICENSE)). Diese Demo-Version ist nicht unter einer offenen Lizenz veröffentlicht; Nutzung und Betrieb nur mit Vertrag. Fassungen bis einschließlich Commit `9425fe7` stehen unter AGPL-3.0 (ab 04.11.2026; Stände bis Commit 8c364c3 unter Apache-2.0) und bleiben unter dieser Lizenz. Fremde Bestandteile behalten ihre eigene Lizenz: offene Geodaten und Statistik mit ihren Lizenzen (siehe „Daten und Lizenzen“).
+© 2026 Panagiotis Herbe, alle Rechte vorbehalten ([`LICENSE`](LICENSE)). Diese Demo-Version ist nicht unter einer offenen Lizenz veröffentlicht; Nutzung und Betrieb nur mit Vertrag. Fassungen bis einschließlich Commit `9425fe7` stehen unter AGPL-3.0-only (ab 04.11.2026; Stände bis Commit 2d90982, in der älteren Historie 8c364c3, unter Apache-2.0) und bleiben unter dieser Lizenz. Fremde Bestandteile behalten ihre eigene Lizenz: offene Geodaten und Statistik mit ihren Lizenzen (siehe „Daten und Lizenzen“).
 
 Panagiotis Herbe · [panoherbe.com](https://panoherbe.com) · [kontakt@panoherbe.com](mailto:kontakt@panoherbe.com)
